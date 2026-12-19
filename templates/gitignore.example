@@ -1,0 +1,11 @@
+/.local/ts-skills/
+/.local/figma/
+/.local/feishu/
+/figma.json
+/feishu.json
+/scripts/lark-cli
+/scripts/figma_design.py
+/scripts/feishu_group.py
+/.agents/skills/figma-design-sync
+/.agents/skills/feishu-project-sync
+/.agents/skills/lark-*
